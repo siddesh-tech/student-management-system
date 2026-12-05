@@ -1,0 +1,183 @@
+# ============================================
+# Java & Maven Build Files
+# ============================================
+
+# Target directory (compiled classes, JARs)
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven Release files
+release.properties
+pom.xml.releaseBackup
+pom.xml.tag
+
+# ============================================
+# IDE Configuration Files
+# ============================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Eclipse
+.classpath
+.project
+.settings/
+*.launch
+.factorypath
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# NetBeans
+nbproject/
+*.nbattrs
+
+# ============================================
+# Operating System Files
+# ============================================
+
+# Windows
+Thumbs.db
+*.lnk
+.windows-build-tools/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.swp
+.swo
+*~
+
+# ============================================
+# Spring Boot & Application Files
+# ============================================
+
+# Application logs
+*.log
+logs/
+log/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# H2 Database files (local testing)
+*.h2.db
+*.trace.db
+
+# Database files
+*.db
+*.sqlite
+
+# Spring Boot built application
+*.exe
+
+# ============================================
+# Environment & Configuration Files
+# ============================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Application secrets (never commit these!)
+secrets.properties
+application-prod.properties
+
+# ============================================
+# Node Dependencies (if using npm/webpack)
+# ============================================
+
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ============================================
+# Build & Gradle (if used)
+# ============================================
+
+.gradle
+build/
+gradle/
+
+# ============================================
+# Git & Repository Files
+# ============================================
+
+# Git files
+.git/
+.gitattributes
+
+# GitHub specific
+.github/
+
+# ============================================
+# Archive & Backup Files
+# ============================================
+
+*.bak
+*.backup
+*.swp
+*.orig
+*.rej
+
+# ============================================
+# Documentation Build Files
+# ============================================
+
+site/
+apidocs/
+javadoc/
+
+# ============================================
+# Misc
+# ============================================
+
+.cache
+.DS_Store
+*.orig
+
+# ============================================
+# Keep these files in Git
+# ============================================
+
+# Ensure these important files are always tracked
+!.gitignore
+!.gitattributes
+!pom.xml
+!README.md
